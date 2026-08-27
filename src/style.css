@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@font-face {
+	font-family: 'LexendGiga';
+	src: url('/LexendGiga.ttf') format('truetype');
+}
+
+@layer base {
+	* {
+		touch-action: none;
+	}
+
+	button:not(:disabled),
+	[role="button"]:not(:disabled) {
+		cursor: pointer;
+	}
+}
