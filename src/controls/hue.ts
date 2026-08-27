@@ -58,6 +58,6 @@ export const decrementLightness = () => {
 };
 
 export const getRgb = () => {
-	if (hue === 0) _init_hue();
+	if (!hue) _init_hue();
 	return hslToRgb(hue, saturation, lightness);
 };
